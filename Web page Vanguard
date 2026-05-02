@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Technology (IST) Internship Interview Experience</title>
+
+  <style>
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      margin: 0;
+
+      background-color: #f5f7fa;
+
+      color: #333;
+
+      line-height: 1.6;
+
+    }
+
+    header {
+
+      background: #b91c1c;
+
+      color: white;
+
+      padding: 40px 20px;
+
+      text-align: center;
+
+    }
+
+    header h1 {
+
+      margin: 0;
+
+      font-size: 2.2rem;
+
+    }
+
+    header p {
+
+      margin-top: 10px;
+
+      font-size: 1.1rem;
+
+      opacity: 0.9;
+
+    }
+
+    .container {
+
+      max-width: 900px;
+
+      margin: 30px auto;
+
+      padding: 0 20px;
+
+    }
+
+    section {
+
+      background: white;
+
+      padding: 25px;
+
+      margin-bottom: 20px;
+
+      border-radius: 10px;
+
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+
+    }
+
+    h2 {
+
+      color: #b91c1c;
+
+      margin-top: 0;
+
+    }
+
+    ul {
+
+      padding-left: 20px;
+
+    }
+
+    li {
+
+      margin-bottom: 10px;
+
+    }
+
+    .highlight {
+
+      background: #fee2e2;
+
+      padding: 10px 15px;
+
+      border-left: 4px solid #b91c1c;
+
+      border-radius: 6px;
+
+      margin: 15px 0;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      padding: 20px;
+
+      font-size: 0.9rem;
+
+      color: #777;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Technology (IST) Internship</h1>
+
+    <p>Two-Day Interview Experience — 9th & 10th</p>
+
+  </header>
+
+  <div class="container">
+
+    <section>
+
+      <h2>Overview</h2>
+
+      <p>
+
+        We are inviting selected candidates to take part in a two-day interview experience
+
+        for our Technology (IST) Internship opportunity. This immersive process is designed
+
+        to evaluate your technical capabilities, problem-solving approach, and alignment with
+
+        our collaborative culture.
+
+      </p>
+
+      <div class="highlight">
+
+        The interview will take place over the <strong>9th and 10th</strong>.
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>What to Expect</h2>
+
+      <ul>
+
+        <li>Technical and problem-solving exercises</li>
+
+        <li>Collaborative group activities</li>
+
+        <li>Individual interviews with team members</li>
+
+        <li>Scenario-based discussions</li>
+
+        <li>Opportunities to engage with technology professionals</li>
+
+      </ul>
+
+    </section>
+
+    <section>
+
+      <h2>Areas of Focus</h2>
+
+      <ul>
+
+        <li>Software engineering and development practices</li>
+
+        <li>Data analysis and data-driven decision making</li>
+
+        <li>Cybersecurity principles and risk awareness</li>
+
+        <li>Cloud technologies and modern infrastructure</li>
+
+        <li>Digital platforms and user-focused solutions</li>
+
+      </ul>
+
+    </section>
+
+    <section>
+
+      <h2>What We Look For</h2>
+
+      <ul>
+
+        <li>Strong analytical and problem-solving skills</li>
+
+        <li>Interest in technology and innovation</li>
+
+        <li>Clear communication and teamwork abilities</li>
+
+        <li>Curiosity and willingness to learn</li>
+
+        <li>Creative and structured thinking</li>
+
+      </ul>
+
+    </section>
+
+    <section>
+
+      <h2>Your Experience</h2>
+
+      <ul>
+
+        <li>Showcase your technical knowledge and thought process</li>
+
+        <li>Work through real-world inspired challenges</li>
+
+        <li>Interact with professionals across technology teams</li>
+
+        <li>Gain insight into company culture and workflows</li>
+
+      </ul>
+
+    </section>
+
+    <section>
+
+      <h2>Preparation Tips</h2>
+
+      <ul>
+
+        <li>Review core technical concepts in your area of interest</li>
+
+        <li>Practice explaining your problem-solving approach clearly</li>
+
+        <li>Prepare examples of teamwork and initiative</li>
+
+        <li>Be ready to ask thoughtful questions</li>
+
+      </ul>
+
+    </section>
+
+    <section>
+
+      <h2>Next Steps</h2>
+
+      <p>
+
+        Following the interview process on the 9th and 10th, successful candidates
+
+        will be contacted with further information regarding the internship opportunity.
+
+      </p>
+
+    </section>
+
+  </div>
+
+  <footer>
+
+    © 2026 Vanguard Interview Experience (Sample Page)
+
+  </footer>
+
+</body>
+
+</html>
